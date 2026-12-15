@@ -1,0 +1,16 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# OS
+.DS_Store
+Thumbs.db
