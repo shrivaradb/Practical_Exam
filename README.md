@@ -1,4 +1,4 @@
-pip install matplotlib mlxtend numpy pandas scikit-learn scipy seaborn
+pip install numpy pandas matplotlib scikit-learn scipy gymnasium ipython ipykernel
 
 GPT explanation link: https://chatgpt.com/share/6b2191b3-2d8c-83ee-9fe6-254360c0b74a
 
