@@ -1,4 +1,6 @@
-pip install numpy pandas matplotlib scikit-learn scipy gymnasium ipython ipykernel
+pip install nltk spacy numpy pandas matplotlib scikit-learn wordcloud indic-nlp-library
+
+python -m spacy download en_core_web_sm
 
 Aryan link: https://github.com/SoulAryan/BTSY_Third_Year
 
